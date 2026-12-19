@@ -215,8 +215,9 @@ Windows, macOS and Linux, x64 and arm64, and checks each build against the sourc
 and `body`, the same files from `export`, and the window's self-check. The builds of a
 release are attached to it after that check and after a run on real PST and OST files,
 and the release's `SHA256SUMS.txt` lists every file attached to it. Nothing to install.
-The builds are not code signed: on Windows, SmartScreen may stop them (More info, then
-Run anyway); on macOS, allow them in System Settings, Privacy & Security, or run
+The Windows builds are code signed as Alexis Brignoni (earlier releases are not), and
+each one is checked again after signing; SmartScreen may still ask once (More info, then
+Run anyway). The macOS and Linux builds are not signed: on macOS, allow them in System Settings, Privacy & Security, or run
 `xattr -dr com.apple.quarantine` on the file or the unzipped `.app`. On macOS and Linux,
 a downloaded command-line file needs `chmod +x` before it runs (and so does the Linux
 window). The window builds include Tcl and Tk, whose licence terms come with them
