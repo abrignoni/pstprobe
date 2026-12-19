@@ -1,10 +1,11 @@
-name: builds
+name: unsigned builds
 
 # Freezes the CLI and the window of a release tag with PyInstaller, checks each binary against
 # the source it was frozen from, and keeps the results as workflow artifacts. Nothing is
 # published from here: the binaries are attached to the release by hand after checking them.
 # The Windows builds are signed with Azure Artifact Signing (sign-windows) and checked again
-# as signed (check-windows); the macOS and Linux builds are not signed.
+# as signed (check-windows); the macOS and Linux builds are not signed. The workflow keeps its
+# old name for now.
 
 on:
   workflow_dispatch:
